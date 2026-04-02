@@ -1,0 +1,1 @@
+# -a-C-program-to-find-sum-and-average-of-10-numbers-using-arrays-
